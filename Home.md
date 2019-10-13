@@ -1,5 +1,7 @@
 # Welcome to the homebridge-homeseer wiki!
 
+This is a placeholder for an updated plugin for HomeSeer 4.
+
 If you're looking for help, please also review the entire ReadMe page at https://www.npmjs.com/package/homebridge-homeseer-plugin-2018. There's a lot of information there that isn't repeated in the wiki pages.
 
 # Index Of Wiki Pages
