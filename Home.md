@@ -2,7 +2,7 @@
 
 This is a placeholder for an updated plugin for HomeSeer 4.
 
-If you're looking for help, please also review the entire ReadMe page at https://www.npmjs.com/package/homebridge-homeseer-plugin-2018. There's a lot of information there that isn't repeated in the wiki pages.
+If you're looking for help, please also review the entire ReadMe page at https://www.npmjs.com/package/homebridge-homeseer4-plugin. There's a lot of information there that isn't repeated in the wiki pages.
 
 # Index Of Wiki Pages
 
@@ -13,20 +13,20 @@ If you're looking for help, please also review the entire ReadMe page at https:/
 * [[Linux Installation and Common Errors Installing on Linux | Linux Installation and Errors]]
 
 ### 1.1. Updating The HomeSeer Plugin
-From time-to-time, you may want to update the Homebridge-Homeseer-Plugin-2018 to the latest version. This is done through the npm update command. To update the plugin, simply enter the following at a command prompt:
+From time-to-time, you may want to update the Homebridge-Homeseer4-Plugin to the latest version. This is done through the npm update command. To update the plugin, simply enter the following at a command prompt:
 `````
 npm -g update
 `````
 Note that this will update all of your npm modules (including those unrelated to Homebridge and this plugin). If you want to update only the plugin, then enter:
 `````
-npm -g update homebridge-homeseer-plugin-2018
+npm -g update homebridge-homeseer4-plugin
 `````
 
 ## 2. Configuring HomeSeer - Enable the HomeSeer ASCII Commands Interface Port!
 
 The plugin requires that you enable the HomeSeer ASCII Port interface. To do so, the "Enable control using ASCII commands" box must be selected on the HomeSeer "Network" settings page. From the "Tools" menu on the HomeSeer web page, select the "Setup" sub-menu  and then the "Network" tab on the web page that appears. After making this change, **You must re-start HomeSeer** or the interface won't enable.  Be sure to also keep the JSON interface enabled.
 
-![](https://github.com/jvmahon/homebridge-homeseer/blob/master/docs/Setup/ASCII%20Interface.PNG)
+![](https://github.com/jvmahon/homebridge-homeseer4/blob/master/docs/Setup/ASCII%20Interface.PNG)
 
 
 ## 3. Setting Up Your Config.json file
@@ -35,7 +35,7 @@ First, consider whether you will need to run a single instance of Homebridge, or
 
 [[Setting Up Your Config.json file]]
 
-And for reference, take a look at the sample configuration file config.sample.json located here: [Sample Configuration Files](https://github.com/jvmahon/homebridge-homeseer/tree/master/config),  but note that the sample configuration file has what looks like comments in the file (lines beginning //). Your actual config.json file must delete all comments - they aren't allowed!
+And for reference, take a look at the sample configuration file config.sample.json located here: [Sample Configuration Files](https://github.com/jvmahon/homebridge-homeseer4/tree/master/config),  but note that the sample configuration file has what looks like comments in the file (lines beginning //). Your actual config.json file must delete all comments - they aren't allowed!
 
 ### Supported Device Types which can be identified in Config.json include:
 
