@@ -2,8 +2,6 @@
 
 These instructions were originally written or installing HomeBridge on Windows 10, 64  bit. They should also work for earlier versions of Windows. 
 
-** Update April 24, 2019 - As Homebridge and NodeJS have evolved, it has, fortunately, become easier to install Homebridge! With the 4.51 update to hap-nodejs, several steps in the earlier installation procedure have been simplified and thus have been eliminated from these instructions.
-
 ** There are a number of steps that say to use Windows Command Prompt. **Do NOT try to use Windows PowerShell** instead. The install will fail if Windows PowerShell is used instead of Command Prompt. **
 
 You should perform the following steps using the account that you will use to run HomeBridge.  This is because, by default, certain HomeBridge modules are installed in the logged-in user's account at: C:\Users\ _your user name_ \AppData\Roaming\npm\node_modules and will not be accessible from other Windows accounts. I've found it helpful to set up a specific Windows "user" just for the running of HomeBridge (e.g., set up a new user under the login name "HomeBridge" or something like that, and then do the installation when logged in as that user).
@@ -11,7 +9,7 @@ You should perform the following steps using the account that you will use to ru
 ## A.	Install Nodejs
 These Windows install instructions have been tested with the v8.x.x series of node so its recommended that you use a version in that series or later. Earlier version of NodeJS may work but haven’t been tested.
 
-The latest version of NodeJS appears to work (12.0.0 as of the last update to this page). You can download it here: https://nodejs.org/
+The latest version of NodeJS appears to work (13.3.0 as of the last update to this page). You can download it here: https://nodejs.org/
 
 
 ## B.	Install Homebridge
@@ -31,15 +29,13 @@ You should see some text displayed and a QR code. If so, HomeBridge installed co
 
 Once homebridge is installed, you are ready to install your plugins. The following instructions are to install the "HomeSeer" plugin, but you can also follow a similar pattern for other plugins.
 
-First, if you used a prior HomeSeer plugin, you must remove it before installing this plugin using, e.g.,:
+First, if you used a prior HomeSeer plugin, you must remove it before installing this plugin. To delete the prior version of this plugin use:
 
-  npm -g uninstall homebridge-homeseer
-  
-  npm -g uninstall homebridge-homeseer-plugin
+     npm -g uninstall homebridge-homeseer-plugin-2018
 
 Then, to install the "new" HomeSeer plugin, enter the following command from the Windows Command Prompt:
 
-     npm -g install homebridge-homeseer-plugin-2018
+     npm -g install homebridge-homeseer4
 
 During installation, you may see a number of warning messages displayed in yellow text. You can ignore those.
 
