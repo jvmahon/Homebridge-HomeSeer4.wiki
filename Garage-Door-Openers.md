@@ -1,6 +1,10 @@
 
 # Garage Door Openers
 
+## Needs Update
+This Wiki Entry needs to be updated to better explain setting of openValue, closingValue and stoppedValue.
+
+
 ## GoControl / Linear GD000Z-4 Type; Aeotec Garage Door Opener
 
 To add a garage door opener, put a GarageDoorOpener entry in the accessories section of your config.json file along the lines of:
