@@ -73,4 +73,45 @@ uuid_base - Generally speaking, you no longer need to specify this parameter for
 ## F.3. You Should include Username / Password
 
 Note that there is a new requirement to specify your HomeSeer login and password in your config.json file. If you do not do so, then"default", "default" will be used.
+ # G. Complex Settings . . .
 
+|Parameter|Required|Used With|Description|
+|---|---|---|---|
+| name				|	Optional	|	All 	|	AutomaticallyAutomatically set to the Homeseer room name + device name if not user-specified
+| ref				|	Mandatory	|	All 	|	User selected. Generally set to the reference # of the primary HomeSeer device for the given "type"
+| uuid_base			|	Optional	|	All 	|	Usually automatically set to "Ref" + the reference #
+| batteryRef		|	Optional	|	All 	|	Identifies the related 'battery' device, if any. Plugin can automatically determine this for Z-Wave devices.
+| batteryThreshold	|	Optional	|	All 	|	User can select the battery threshold, if desired.
+| onValue			|	Optional	|	Lights, Fan, Outlet, Switches 	|	User RARELY needs to set this. Generally, only set if your device turns on using a value other than 255.
+| offValue			|	Optional	|	Lights, Fan, Outlet, Switches 	|	User RARELY needs to set this. Generally, only set if your device turns off using a value other than 0.
+| levels			|	Optional	|	Lights, Fan	|	User RARELY needs to set this. Used to set the number of levels used by a device supporting a percentage setting. Z-Wave has a quirk that it only supports 99 levels (0 - 99%) . Most other lighting / multilevel devices support 100 levels (0 - 100%)
+| offValues			|	Optional	|	Sensors	|	An ARRAY of  values used for sensor devices. Should be set to include all possible values reported by HomeSeer for an "off" or "untriggered state".
+| tamperRef			|	Optional	|	Sensors |	User selected. Generally set to the reference # of the a HomeSeer tamper device. May be used for some sensors
+| lockValue			|	Optional 	|	Lock	|	Value to command HomeSeer to lock door / reported when door is locked.
+| unlockValue		|	Optional 	|	Lock	|	Value to command HomeSeer to unlock door / reported when door is unlocked.
+| doorSensorRef		|	Optional 	|	Lock	|	Set to ref # of contact sensor indicating if door is open or closed. "doorSensorRef" doesn't do anything. In future versions of plugin, it may be used to inhibit door locking if the door isn't fully closed.
+| openValue			|	Optional 	|	Lock	|	Value reported by HomeSeerwhen door is open
+| closedValue		|	Optional 	|	Lock	|	Value reported by HomeSeerwhen door is open
+| openingValue		|	Optional 	|	Lock	|	Value reported by HomeSeer when door is in the process of opening
+| closingValue		|	Optional 	|	Lock	|	Value reported by HomeSeer when door is in the process of closing
+| stoppedValue		|	Optional 	|	Lock	|	Value reported by HomeSeer when door has stopped moving, but is neither open or closed.
+| armStayValue		|	Optional 	|	SecuritySystem	|	Value sent to HomeSeer to indicate the system should be armed, with 'people home' mode.
+| armAwayValue		|	Optional 	|	SecuritySystem	|	Value sent to HomeSeer to indicate the system should be armed, with 'nobody home'.
+| armNightValue		|	Optional 	|	SecuritySystem	|	Value sent to HomeSeer to indicate the system should be armed, 'night mode'.
+| disarmValue		|	Optional 	|	SecuritySystem	|	Value sent to HomeSeer to indicate the system should be disarmed.
+| armedStayValues	|	Optional 	|	SecuritySystem	|	Array of Values reporting system is armed, with people home mode.
+| armedAwayValues	|	Optional 	|	SecuritySystem	|	Array of Values reporting system is armed, with nobody home.
+| armedNightValues	|	Optional 	|	SecuritySystem	|	Array of Values reporting system is armed in home mode, night mode.
+| disarmedValues	|	Optional 	|	SecuritySystem	|	Array of Values reporting system is disarmed.
+| alarmValues		|	Optional 	|	SecuritySystem	|	Array of Values reporting system is currently in an alarm triggered state.
+| controlRef		|	Optional 	|	Thermostat	|				Set to HomeSeer device by which you select the Off / Heat / Cool / Auto state.
+| stateRef			|	Optional 	|	Thermostat	|				Set to HomeSeer device reporting the actually running state (Off / Heat / Cool). Sometimes this is the same as controlRef!
+| heatingSetpointRef |	Optional 	|	Thermostat	|	Either "heatingSetpointRef" or "coolingSetpointRef" must be set (usually both are!)
+| coolingSetpointRef |	Optional 	|	Thermostat	|	Either "heatingSetpointRef" or "coolingSetpointRef" must be set (usually both are!)
+| humidityRef		|	Optional 	|	Thermostat	|	optional. Set to HomeSeer device that provides a humidity report.
+| humidityTargetRef |	Optional 	|	Thermostat	|	Set to HomeSeer device that allows you to set humidity setpoint.
+| valveType			|	Optional 	|	Valve	|  Valve type. 0 = Generic, 1 = Irrigation, 2 = Shower Head, 3 = Faucet. 
+| openValve			|	Optional 	|	Valve	|  Value sent to open the valve
+| closeValve		|	Optional 	|	Valve	|		Value sent to close the valve
+| useTimer			|	Optional 	|	Valve	|  Experimental - enables valve timer functionality. Set timer from devices "details" page.
+| minTime			|	Optional 	|	Valve	|  Experimental - minimum time in Seconds when valve timer functionality is enabled.
