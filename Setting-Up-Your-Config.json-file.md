@@ -91,11 +91,11 @@ This section needs to be cleaned up! This is a listing of all the parameters tha
 | lockValue |	Optional 	|	Lock	|	Value to command HomeSeer to lock door / reported when door is locked.
 | unlockValue |	Optional 	|	Lock	|	Value to command HomeSeer to unlock door / reported when door is unlocked.
 | doorSensorRef	 |	Optional 	|	Lock	|	Set to ref # of contact sensor indicating if door is open or closed. "doorSensorRef" doesn't do anything. In future versions of plugin, it may be used to inhibit door locking if the door isn't fully closed.
-| openValue			|	Optional 	|	Lock	|	Value reported by HomeSeerwhen door is open
-| closedValue		|	Optional 	|	Lock	|	Value reported by HomeSeerwhen door is open
-| openingValue		|	Optional 	|	Lock	|	Value reported by HomeSeer when door is in the process of opening
-| closingValue		|	Optional 	|	Lock	|	Value reported by HomeSeer when door is in the process of closing
-| stoppedValue		|	Optional 	|	Lock	|	Value reported by HomeSeer when door has stopped moving, but is neither open or closed.
+| openValue			|	Optional 	|	GarageDoorOpener|	Value reported by HomeSeerwhen door is open
+| closedValue		|	Optional 	|	GarageDoorOpener|	Value reported by HomeSeerwhen door is open
+| openingValue		|	Optional 	|	GarageDoorOpener|	Value reported by HomeSeer when door is in the process of opening
+| closingValue		|	Optional 	|	GarageDoorOpener|	Value reported by HomeSeer when door is in the process of closing
+| stoppedValue		|	Optional 	|	GarageDoorOpener|	Value reported by HomeSeer when door has stopped moving, but is neither open or closed.
 | armStayValue		|	Optional 	|	SecuritySystem	|	Value sent to HomeSeer to indicate the system should be armed, with 'people home' mode.
 | armAwayValue		|	Optional 	|	SecuritySystem	|	Value sent to HomeSeer to indicate the system should be armed, with 'nobody home'.
 | armNightValue		|	Optional 	|	SecuritySystem	|	Value sent to HomeSeer to indicate the system should be armed, 'night mode'.
