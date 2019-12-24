@@ -3,7 +3,7 @@
 A good starting point to setting up the config.json file is the examples found at: https://github.com/jvmahon/homebridge-homeseer4/tree/master/config .
 There are two sample files there:
 
-1. "config.simple.json" - This is the simplest 'minimal' file for setting up devices. I generally recommend people start with this file (rename it to config.json). Devices are set up by adding them to group arrays as a comma-separated list of HomeSeer references. For example, if you had two lightbulbs with homeseer references 200, and 210 and two thermostat with root devices 128 and 1100 you would add them as shown below. NOTE: Thermostats are added using their HomeSeer 'root' device reference number, while other devices use the device's reference number directly, not the 'root' device.
+1. "config.simple.json" - This is the simplest 'minimal' file for setting up devices. I generally recommend people start with this file (rename it to config.json). Devices are set up by adding them to group arrays as a comma-separated list of HomeSeer references. For example, if you had two lightbulbs with homeseer references 200, and 210 and two thermostat with root devices 128 and 1100 you would add them as shown below. **NOTE: Thermostats are added using their HomeSeer 'root' device reference number, while other devices use the device's reference number directly, not the 'root' device.**
 
 `````	
 			"Fans": 	[],
@@ -30,8 +30,7 @@ There are two sample files there:
 `````
 
 
-2. "config.complex.json" should be used by most people who need to customize the settings of devices a bit more. 
-* Additional instructions need to be adde about this"
+2. "config.complex.json" should be used by most people who need to customize the settings of devices a bit more. As with config.simple.json, the "complex" file gets renamed as config.json and placed in your homebridge directory. The config.complex.json also shows how devices can be added by detailing them individually as entries in the "accessories" rather. Adding devices using the "accessories" group method allows a much higher degree of cutomization of thier parameters, including, e.g., setting particular on and off values used by bulbs, switches, and outlets as well as values used by various sensors.
 
 
 # B. Set HomeSeer to Display Reference Numbers!
