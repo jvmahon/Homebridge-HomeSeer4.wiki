@@ -74,22 +74,23 @@ uuid_base - Generally speaking, you no longer need to specify this parameter for
 
 Note that there is a new requirement to specify your HomeSeer login and password in your config.json file. If you do not do so, then"default", "default" will be used.
  # G. Complex Settings . . .
+This section needs to be cleaned up! This is a listing of all the parameters that may be used when you set up devices in the "accessories" block of the config.json.
 
 |Parameter|Required|Used With|Description|
 |---|---|---|---|
-| name				|	Optional	|	All 	|	AutomaticallyAutomatically set to the Homeseer room name + device name if not user-specified
-| ref				|	Mandatory	|	All 	|	User selected. Generally set to the reference # of the primary HomeSeer device for the given "type"
-| uuid_base			|	Optional	|	All 	|	Usually automatically set to "Ref" + the reference #
+| name |	Optional	|	All 	| Automatically set to the Homeseer room name + device name if not user-specified
+| ref	 |	Mandatory	|	All 	|	User selected. Generally set to the reference # of the primary HomeSeer device for the given "type". For Thermostats, this is the primary temperature sensor device.
+| uuid_base |	Optional	|	All 	|	Usually automatically set to "Ref" + the reference #
 | batteryRef		|	Optional	|	All 	|	Identifies the related 'battery' device, if any. Plugin can automatically determine this for Z-Wave devices.
 | batteryThreshold	|	Optional	|	All 	|	User can select the battery threshold, if desired.
-| onValue			|	Optional	|	Lights, Fan, Outlet, Switches 	|	User RARELY needs to set this. Generally, only set if your device turns on using a value other than 255.
-| offValue			|	Optional	|	Lights, Fan, Outlet, Switches 	|	User RARELY needs to set this. Generally, only set if your device turns off using a value other than 0.
-| levels			|	Optional	|	Lights, Fan	|	User RARELY needs to set this. Used to set the number of levels used by a device supporting a percentage setting. Z-Wave has a quirk that it only supports 99 levels (0 - 99%) . Most other lighting / multilevel devices support 100 levels (0 - 100%)
-| offValues			|	Optional	|	Sensors	|	An ARRAY of  values used for sensor devices. Should be set to include all possible values reported by HomeSeer for an "off" or "untriggered state".
-| tamperRef			|	Optional	|	Sensors |	User selected. Generally set to the reference # of the a HomeSeer tamper device. May be used for some sensors
-| lockValue			|	Optional 	|	Lock	|	Value to command HomeSeer to lock door / reported when door is locked.
-| unlockValue		|	Optional 	|	Lock	|	Value to command HomeSeer to unlock door / reported when door is unlocked.
-| doorSensorRef		|	Optional 	|	Lock	|	Set to ref # of contact sensor indicating if door is open or closed. "doorSensorRef" doesn't do anything. In future versions of plugin, it may be used to inhibit door locking if the door isn't fully closed.
+| onValue |	Optional	|	Lights, Fan, Outlet, Switches 	|	User RARELY needs to set this. Generally, only set if your device turns on using a value other than 255.
+| offValue |	Optional	|	Lights, Fan, Outlet, Switches 	|	User RARELY needs to set this. Generally, only set if your device turns off using a value other than 0.
+| levels |	Optional	|	Lights, Fan	|	User RARELY needs to set this. Used to set the number of levels used by a device supporting a percentage setting. Z-Wave has a quirk that it only supports 99 levels (0 - 99%) . Most other lighting / multilevel devices support 100 levels (0 - 100%)
+| offValues |	Optional	|	Sensors	|	An ARRAY of  values used for sensor devices. Should be set to include all possible values reported by HomeSeer for an "off" or "untriggered state".
+| tamperRef |	Optional	|	Sensors |	User selected. Generally set to the reference # of the a HomeSeer tamper device. May be used for some sensors
+| lockValue |	Optional 	|	Lock	|	Value to command HomeSeer to lock door / reported when door is locked.
+| unlockValue |	Optional 	|	Lock	|	Value to command HomeSeer to unlock door / reported when door is unlocked.
+| doorSensorRef	 |	Optional 	|	Lock	|	Set to ref # of contact sensor indicating if door is open or closed. "doorSensorRef" doesn't do anything. In future versions of plugin, it may be used to inhibit door locking if the door isn't fully closed.
 | openValue			|	Optional 	|	Lock	|	Value reported by HomeSeerwhen door is open
 | closedValue		|	Optional 	|	Lock	|	Value reported by HomeSeerwhen door is open
 | openingValue		|	Optional 	|	Lock	|	Value reported by HomeSeer when door is in the process of opening
