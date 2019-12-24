@@ -30,7 +30,7 @@ There are two sample files there:
 `````
 
 
-2. "config.complex.json" should be used by most people who need to customize the settings of devices a bit more. As with config.simple.json, the "complex" file gets renamed as config.json and placed in your homebridge directory. The config.complex.json also shows how devices can be added by detailing them individually as entries in the "accessories" rather. Adding devices using the "accessories" group method allows a much higher degree of cutomization of thier parameters, including, e.g., setting particular on and off values used by bulbs, switches, and outlets as well as values used by various sensors.
+2. "config.complex.json" should be used by people who need to customize the settings of devices for unique circumstances. As with config.simple.json, the "complex" file gets renamed as config.json and placed in your homebridge directory. The config.complex.json also shows how devices can be added by detailing them individually as entries in the "accessories" rather. Adding devices using the "accessories" group method allows a much higher degree of customization of their parameters, including, e.g., setting particular on and off values used by bulbs, switches, and outlets as well as values used by various sensors. Section "G", below, gives more information on customization parameters.
 
 
 # B. Set HomeSeer to Display Reference Numbers!
@@ -74,7 +74,7 @@ uuid_base - Generally speaking, you no longer need to specify this parameter for
 
 Note that there is a new requirement to specify your HomeSeer login and password in your config.json file. If you do not do so, then"default", "default" will be used.
  # G. Complex Settings . . .
-This section needs to be cleaned up! This is a listing of all the parameters that may be used when you set up devices in the "accessories" block of the config.json.
+This section needs to be cleaned up! This is a listing of all the parameters that may be used when you set up devices in the "accessories" block of the config.json. Please refer to the config.complex.json file at https://github.com/jvmahon/Homebridge-HomeSeer4/tree/master/config for additional information.
 
 |Parameter|Required|Used With|Description|
 |---|---|---|---|
