@@ -17,9 +17,19 @@ From time-to-time, you may want to update the Homebridge-Homeseer4-Plugin to the
 `````
 npm -g update
 `````
-Note that this will update all of your npm modules (including those unrelated to Homebridge and this plugin). If you want to update only the plugin, then enter:
+Note that this will update all of your npm modules (including those unrelated to Homebridge and this plugin). If you want to update only the homeseer plugin, then enter:
 `````
-npm -g update homebridge-homeseer4-plugin
+npm -g update homebridge-homeseer4
+`````
+
+From time-to-time, I've noticed that npm doesn't do an update even though it should. So if you know there is another version available, you run the update, and nothing happens, re-run the install command and re-install over the 'old' version.
+`````
+npm -g install homebridge-homeseer4
+`````
+
+To check which version you currently have installed, run the command:
+`````
+npm -g list --depth=0
 `````
 
 ## 2. Configuring HomeSeer - Enable the HomeSeer ASCII Commands Interface Port!
