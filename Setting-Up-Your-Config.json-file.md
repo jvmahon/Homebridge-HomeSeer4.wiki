@@ -26,6 +26,7 @@ There are two sample files there:
 			"OccupancySensors": 	[],
 			"SmokeSensors": 	[],
 			"TemperatureSensors": 	[],
+			"Valves": 	[],
 			"SecuritySystems": 	[],
 `````
 
