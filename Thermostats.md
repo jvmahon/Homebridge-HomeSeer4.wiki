@@ -3,6 +3,9 @@
 ## Simplified Setup
 The plugin now supports a greatly simplified method of setting up thermostats. Simply list each thermostat's root device in the array "Thermostats": [] shown in the sample configuration file config.simple.json.
 
+You can also list it in the "accessories" section by the root device using the following entry (where 1234 is the HomeSeer reference number for the root device)
+{"type":"Thermostat", "ref":1234}
+
 ## Customized / Complex Setup
 
 You may also set up Thermostats as "type":"Thermostat" in the "accessories" section of your config.json. This implementation assumes your HomeSeer thermostat users separately referenced control devices for setting the heating and cooling temperatures,  
