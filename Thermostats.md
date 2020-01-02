@@ -5,7 +5,10 @@ The plugin now supports a greatly simplified method of setting up thermostats. S
 
 ## Customized / Complex Setup
 
-You may also set up Thermostats as "type":"Thermostat" in the "accessories" section of your config.json. This implementation assumes your HomeSeer thermostat users separately referenced control devices for setting the heating and cooling temperatures,  You can add a Thermostat by including an entry in the accessories section of your config.json like so:
+You may also set up Thermostats as "type":"Thermostat" in the "accessories" section of your config.json. This implementation assumes your HomeSeer thermostat users separately referenced control devices for setting the heating and cooling temperatures,  
+
+
+You can add a Thermostat by including an entry in the accessories section of your config.json like so:
 
 ```
 {
@@ -24,7 +27,11 @@ where:
 
 "ref" is the current temperature device; 
 
-"setPointRef" is the target temperature device, 
+"heatingSetPointRef" is the target heating temperature device, 
+
+"coolingSetPointRef" is the target heating temperature device, 
+
+Note - if your system only supports heating, you should only set "heatingSetpointRef"; similarly,  if your system only supports cooling, you should only set "coolingSetpointRef"
 
 "controlRef" is the device to select the heating mode (Off, Heat, Cool, Auto), and 
 
