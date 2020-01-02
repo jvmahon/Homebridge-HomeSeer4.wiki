@@ -1,6 +1,8 @@
 | Version | Description|
 | ------- | --- |
-| 0.0.27  | (pending) Added notifier to inform user when an update is available. |
+| 0.0.29  | (planned) Change automatically generated naming to remove the dash between the room name and the item name. Add checking so that plugin detects if user mistakenly specified a root device in the config.json. Allow "username" in addition to "login" for specifying the login infomration |
+| 0.0.28  | Added notifier to inform user when an update is available. |
+| 0.0.27  | Added notifier to inform user when an update is available. |
 | 0.0.26  | Fix for Garage Door Openers. |
 | 0.0.24  | Fixed a 'race' condition in JavaScript which caused some lights not to be correctly identified as dimmers |
 | 0.0.21  | Fixed an error that could prevents some lights from turning off. |
