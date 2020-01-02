@@ -25,7 +25,7 @@ If you do encounter errors installing HomeBridge, please check out the "Installa
 
 ## A.4. Install the Plugin
 
-          sudo npm -g install homebridge-homeseer-plugin-2018
+          sudo npm -g install homebridge-homeseer4
 
 # B. Starting HomeBridge (and HomeSeer) at Boot!
 
