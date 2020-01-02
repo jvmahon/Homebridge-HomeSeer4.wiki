@@ -4,9 +4,8 @@ This guide includes notes regarding installation on Linux and, specifically, on 
 My Linux knowledge is limited, so I'd welcome any additional clarifications to this page from you Linux users out there! Here are the basics:
 
 ## A.1 - Update Node
-Check your 'node' version. From a command prompt, enter 'node -v' . I've heard that there are problems getting the plugin to work if node is less than version 7.  Testing and development of this plugin was done using Node 8.6.4 and I recommend you use the 8.x.x series of node. You can get an updated node from here: www.nodejs.org
+Check your 'node' version. From a command prompt, enter 'node -v' . Testing and development of this plugin was done using Node 13.x.x and I recommend you use that series of node. You can get an updated node from here: www.nodejs.org
 
-BUT CAUTION - As of April 2018,  I have also had problems getting homebridge to work if Node 9.x.x or 10.0.1 are used. So really, just use the 8.x.x series and save yourself the headache!
 
 ## A.2 - Be sure to Install libavahi-compat-libdnssd-dev First!
 Homebridge and its HAP-NodeJS component makes use of Apple's Bonjour technology. You *must* perform the following installation of a Bonjour compatible support package to get this to work!
