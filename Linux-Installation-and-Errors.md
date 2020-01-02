@@ -8,6 +8,9 @@ Check your 'node' version. From a command prompt, enter 'node -v' . Testing and 
 
 
 ## A.2 - Be sure to Install libavahi-compat-libdnssd-dev First!
+
+Update: Jan. 2020 - I'm not sure this is still needed - I understand homebridge is now using a different bonjour library than when these instructions were originally written, but there is probably no harm installing it anyway.
+
 Homebridge and its HAP-NodeJS component makes use of Apple's Bonjour technology. You *must* perform the following installation of a Bonjour compatible support package to get this to work!
 
           sudo apt-get install libavahi-compat-libdnssd-dev
