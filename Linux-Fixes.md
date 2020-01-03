@@ -22,10 +22,10 @@ systemctl start homebridge
 "host": "http://<MY HS SERVER IP>:80",
 "ASCIIport":11000,
 "login":"<MY USERNAME>",
-"password":"<MYPASSWORD>",[/HTML]
+"password":"<MYPASSWORD>",
 `````
 
-5. Uninstall homebridge-homeseer-plugin-2018 plugin u
+5. Uninstall homebridge-homeseer-plugin-2018 plugin if you were using that.
 
 6. Install the homebridge-homeseer4 plugin 
 
