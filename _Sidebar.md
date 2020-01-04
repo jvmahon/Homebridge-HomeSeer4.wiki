@@ -8,7 +8,7 @@
 
   - [Automatic Startup](Automatically-Start-HomeSeer-and-Homebridge-at-Windows-Startup)
 
-- [Running-Multiple-Instances-of-HomeBridge](Running-Multiple-Instances-of-HomeBridge)
+- [Running Multiple Instances of HomeBridge](Running-Multiple-Instances-of-HomeBridge)
 
 ## Configuring Devices
 
@@ -34,11 +34,11 @@
 
 * [Running HomeSeer Events](Running-HomeSeer-Events)
 
-* [Show-the-same-device-in-multiple-rooms](Show-the-same-device-in-multiple-rooms)
+* [Show the same device in multiple rooms](Show-the-same-device-in-multiple-rooms)
 
 * [Mapping HomeKit Devices to a Virtual HomeSeer Device](Mapping-HomeKit-Devices-to-a-Virtual-HomeSeer-Device)
 
-  * [Using-GeoFencing-in-HomeSeer](Using-GeoFencing-in-HomeSeer)
+  * [Using GeoFencing in HomeSeer](Using-GeoFencing-in-HomeSeer)
 
 * [Issue Posting](Issue-Posting)
 
