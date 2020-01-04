@@ -6,6 +6,8 @@ The plugin now supports a greatly simplified method of setting up thermostats. S
 `````
 "Thermostats": [111, 222, 333],
 `````
+## Multiple Room Support
+This plugin allows you to create duplicate copies of a Thermostat in HomeKit so that you can place the same Thermostat into multiple 'rooms' on  your iOS Device. See instructions [Show the same device in multiple rooms](Show-the-same-device-in-multiple-rooms)
  
 ## Customized / Complex Setup
 
