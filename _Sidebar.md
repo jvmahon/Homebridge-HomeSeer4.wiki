@@ -1,4 +1,4 @@
-* [Home](Home)
+# [Home](Home)
 
 * Homebridge and Plugin Installation
 
