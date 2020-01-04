@@ -1,6 +1,7 @@
 | Version | Description|
 | ------- | --- |
-| 0.0.31  | (preliminary) Fix bugs in Thermostat code. Add support for 'Nest' thermostat plugin. |
+| 0.0.34  | Fix bugs in Lock code. Add support for non-Zwave locks. |
+| 0.0.31  | Fix bugs in Thermostat code. Add support for 'Nest' thermostat plugin. |
 | 0.0.29  | Change automatically generated naming to remove the dash between the room name and the item name. Warn if "login" and "password" aren't both entered in config.json |
 | 0.0.28  | Added notifier to inform user when an update is available. |
 | 0.0.27  | Added notifier to inform user when an update is available. |
