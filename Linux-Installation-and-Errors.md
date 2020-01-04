@@ -157,8 +157,69 @@ In some cases, outdated cache information can cause problems after an update, so
 
      npm -g cache verify
 
-## Miscellaneous
+## D. Devices Not Appearing or Updating After A Change to Homebridge or config.json
+After an update to homebridge or if "too many" changes re made to config.json, you can sometimes get into a situation where the iOS Home Application either no longer recognizes a previously paired homebridge, or else it can't "see" homebridge for pairing.
+
+The only way I've found to solve this is to do the following:
+
+1. first delete the homebridge bridge from your iOS home application. This, unfortunately, has the effect of deleting all of the devices on that bridge from the iOS Home application.
+
+2. You'll now want to re-pair iOS and Homebridge. However, if homebridge previously successfully paired, it won't pair again! To fix that, you need to delete the contents of two folders, "persist" and "accessories".  The "persist" and "accessories" folders are located in the same folder as your config.json file.
+
+3. Delete the contents of the "persist" and "accessories" folder and then re-start homebridge.
+
+     * In Linux, these folders are typically located at the path: /home/pi/.homebridge
+For Linux you may need to change the mode of the folders to 777 and delete using the following:
+
+`````
+     sudo chmod -R 777 /home/pi/.homebridge/persist
+     sudo chomod -R 777 /home/pi/.homebridge/accessories
+     rm -r /home/pi/.homebridge/persist
+     rm -r /home/pi/.homebridge/accessories
+`````
+
+4. After homebridge re-starts, then re-pair with the iOS Home application.
+
+
+## E. Miscellaneous
 If you were unable to successfully install Homebridge, check out the wiki and issues section of the Homebridge site for additional information regarding installation on Linux. See: https://www.npmjs.com/package/homebridge and at  www.github.comhttps://www.npmjs.com/package/homebridge. If searching in the issues section, you'll also want to see closed out issues so be sure not to include "is:open" in the search field.
+
+## F. Update NodeJS For Linux
+
+This section is incomplete and is meant to outline the procedure for updating NodeJS on Linux. Usually, this should be straightfoward -- these instructions are to help if you get into trouble doing the update.
+
+1. Update nodejs
+`````
+sudo npm install npm@latest -g
+sudo npm cache clean -f
+sudo npm install -g
+sudo n stable
+`````
+2. Fix path of homebridge.service
+`````
+(/usr/local/bin/homebridge)
+`````
+
+3. Restart homebridge
+`````
+systemctl start homebridge
+`````
+
+4. Update config.json to add the "login" and "password" fields
+`````
+"platform": "HomeSeer",
+"name": "HomeSeer",
+"host": "http://<MY HS SERVER IP>:80",
+"ASCIIport":11000,
+"login":"<MY USERNAME>",
+"password":"<MYPASSWORD>",
+`````
+
+5. Uninstall homebridge-homeseer-plugin-2018 plugin if you were using that.
+
+6. Install the homebridge-homeseer4 plugin 
+
+7. Restart the homebridge plugin 
 
 
 
