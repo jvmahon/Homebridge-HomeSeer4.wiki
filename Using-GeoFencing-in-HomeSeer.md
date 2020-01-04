@@ -1,6 +1,8 @@
-This is a stub for how to convey geofence info. from the iOS device to HomeSeer
+This is a stub for how to convey geofence info. from the iOS device to HomeSeer.
 
-This will be clarified at a later date.
+Normally, you will use your iPhone / i-Device to run the geofenced Automation. The instructions here are for a much more specialized case in which you want to inform HomeSeer that the iPhone has entered or left a GeoFenced region.
+
+This wiki section will be clarified at a later date.
 
 Basics:
 
