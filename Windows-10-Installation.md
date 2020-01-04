@@ -7,9 +7,9 @@ These instructions were originally written or installing HomeBridge on Windows 1
 You should perform the following steps using the account that you will use to run HomeBridge.  This is because, by default, certain HomeBridge modules are installed in the logged-in user's account at: C:\Users\ _your user name_ \AppData\Roaming\npm\node_modules and will not be accessible from other Windows accounts. I've found it helpful to set up a specific Windows "user" just for the running of HomeBridge (e.g., set up a new user under the login name "HomeBridge" or something like that, and then do the installation when logged in as that user).
 
 ## A.	Install Nodejs
-These Windows install instructions have been tested with the v8.x.x series of node so its recommended that you use a version in that series or later. Earlier version of NodeJS may work but haven’t been tested.
+These Windows install instructions have been tested with the v12.x.x series of node so its recommended that you use a version in that series or later. Earlier version of NodeJS may work but haven’t been tested.
 
-The latest version of NodeJS appears to work (13.3.0 as of the last update to this page). You can download it here: https://nodejs.org/
+The latest version of NodeJS appears to work (13.5.0 as of the last update to this page). You can download it here: https://nodejs.org/
 
 
 ## B.	Install Homebridge
