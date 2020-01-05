@@ -34,6 +34,10 @@
 
 * [Issue Posting](Issue-Posting)
 
+# FAQs
+
+[Why won't my device names change after I edit them in config.json](Changing-Device-Names)
+
 ## Miscellaneous
 
 * [Running HomeSeer Events](Running-HomeSeer-Events)
