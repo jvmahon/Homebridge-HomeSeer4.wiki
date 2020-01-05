@@ -1,5 +1,7 @@
 # [Home](Home)
 
+* [Having Issues?](Issue-Posting)
+
 ## Homebridge and Plugin Installation
 
 - [Linux Installation](Linux-Installation-and-Errors)
@@ -29,10 +31,6 @@
   * [Thermostats](Thermostats)
 
   * [Windows and Window Coverings](Windows-and-Window-Coverings-Settings)
-
-# Reporting Issues
-
-* [Issue Posting](Issue-Posting)
 
 # FAQs
 
