@@ -30,6 +30,10 @@
 
   * [Windows and Window Coverings](Windows-and-Window-Coverings-Settings)
 
+# Reporting Issues
+
+* [Issue Posting](Issue-Posting)
+
 ## Miscellaneous
 
 * [Running HomeSeer Events](Running-HomeSeer-Events)
@@ -39,8 +43,6 @@
 * [Mapping HomeKit Devices to a Virtual HomeSeer Device](Mapping-HomeKit-Devices-to-a-Virtual-HomeSeer-Device)
 
   * [Using GeoFencing in HomeSeer](Using-GeoFencing-in-HomeSeer)
-
-* [Issue Posting](Issue-Posting)
 
 * [Version History](Version-History)
 
