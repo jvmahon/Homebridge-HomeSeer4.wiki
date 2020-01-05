@@ -1,8 +1,9 @@
-# [Home](Home)
+# Home
+* [Home Page](Home)
 
 * [Having Issues?](Issue-Posting)
 
-## Homebridge and Plugin Installation
+## Installation
 
 - [Linux Installation](Linux-Installation-and-Errors)
 
