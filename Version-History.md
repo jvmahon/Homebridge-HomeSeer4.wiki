@@ -1,5 +1,6 @@
 | Version | Description|
 | ------- | --- |
+| 0.0.36  | Changed send-to-HomeSeer code to inhibit send of value when value hasn't changed (addresses Nest Thermostat mode change issue). |
 | 0.0.34  | Fix bugs in Lock code. Add support for non-Zwave locks. |
 | 0.0.31  | Fix bugs in Thermostat code. Add support for 'Nest' thermostat plugin. |
 | 0.0.29  | Change automatically generated naming to remove the dash between the room name and the item name. Warn if "login" and "password" aren't both entered in config.json |
