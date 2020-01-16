@@ -1,6 +1,12 @@
 
 # Garage Door Openers
 
+## MyQ - Liftmaster / Chamberlain
+If you are using a MyQ garage door opener (e.g., from Chamberlain or LiftMaster), I recommend you use the following plugin to create the interface between HomeSeer and the MyQ controller: https://github.com/DoctorMcKay/HSPI_LiftMasterMyQ
+
+Once you have done that, adding the garage door should be as easy as including its HomeSeer reference number in the config.json array: "GarageDoorOpeners" : [ \<Comma separated list of HomeSeer reference numbers\>]
+
+
 ## Needs Update
 This Wiki Entry needs to be updated to better explain setting of openValue, closingValue and stoppedValue.
 
