@@ -1,7 +1,8 @@
 | Version | Description|
 | ------- | --- |
+| 0.0.37  | No new features. This was a cleanup of the code moving (almost) all of the HomeSeer interaction code into its own JavaScript class 'HomeSeerSystem' which is defined in the file "/lib/HomeSeerSystemObject.js".  Still planning a bit more code cleanup in later versions |
 | 0.0.36  | Changed send-to-HomeSeer code to inhibit send of value when value hasn't changed (addresses Nest Thermostat mode change issue). |
-| 0.0.34  | Fix bugs in Lock code. Add support for non-Zwave locks. |
+| 0.0.34  | Fix bugs in 'Lock' device code. Add support for non-Zwave locks. |
 | 0.0.31  | Fix bugs in Thermostat code. Add support for 'Nest' thermostat plugin. |
 | 0.0.29  | Change automatically generated naming to remove the dash between the room name and the item name. Warn if "login" and "password" aren't both entered in config.json |
 | 0.0.28  | Added notifier to inform user when an update is available. |
