@@ -7,9 +7,20 @@ If you are using a MyQ garage door opener (e.g., from Chamberlain or LiftMaster)
 Once you have done that, adding the garage door should be as easy as including its HomeSeer reference number in the config.json array: "GarageDoorOpeners" : [ \<Comma separated list of HomeSeer reference numbers\>]
 
 
-## Needs Update
-This Wiki Entry needs to be updated to better explain setting of openValue, closingValue and stoppedValue.
+## Virtual Openers
+The "simplified" device entry for the GarageDoorOpener where you enter just the device reference expects it to be either a Z-Wave garage door opener, or the plugin "MyQ or "LiftMaster myQ". For a virtual garage door opener, you will have to detail the parameters used for open, opening, stopped, closing, close. To do this, specify the garage door opener in the "accessories" section. The full set of parameters are listed below. You can get the numeric values from the device's "Status Graphics" page.
 
+`````
+{
+	"type": "GarageDoorOpener",
+        "ref": 123,                 // HomeSeer reference # for the device
+	"openValue": 255,     // Control Value used to cause the door to open.
+	"closedValue": 0,    // Control Value used to cause the door to close.
+	"openingValue": 254,        // Status Value used to indicate the door is opening.
+	"closingValue": 252,       // Status Value used to indicate the door is closing
+	"stoppedValue": 253       // Status Value used to indicate the door has stopped part-way.
+}
+`````
 
 ## GoControl / Linear GD000Z-4 Type; Aeotec Garage Door Opener
 
