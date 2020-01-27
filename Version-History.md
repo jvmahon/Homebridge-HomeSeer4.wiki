@@ -1,5 +1,6 @@
 | Version | Description|
 | ------- | --- |
+| 0.0.40  | Fixed a type conversion bug in processing received data.|
 | 0.0.39  | Fixed a bug in sensor code that caused crash when adding a TemperatureSensor. |
 | 0.0.38  | Fixed a bug in networking code where login / password was always set to "default", "default" regardless of what was set in config.json. |
 | 0.0.37  | No new features. This was a cleanup of the code moving (almost) all of the HomeSeer interaction code into its own JavaScript class 'HomeSeerSystem' which is defined in the file "/lib/HomeSeerSystemObject.js".  Still planning a bit more code cleanup in later versions |
