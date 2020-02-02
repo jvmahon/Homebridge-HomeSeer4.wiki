@@ -1,5 +1,6 @@
 | Version | Description|
 | ------- | --- |
+| 0.0.43  | Changed telnet interface to use a queue with 50mSec spacing between commands sent to HomeSeer. This was to fix an error that occurred when scenes were activated with many commands. Also changed how dimmer lights turn on - updated so that, when an icon is tapped in iOS Home, the light is first sent its "last value" - that is, no longer sending 255 to turn on the dimmer, but using its actual last value stored in iOS Home app.|
 | 0.0.40  | Fixed a type conversion bug in processing received data.|
 | 0.0.39  | Fixed a bug in sensor code that caused crash when adding a TemperatureSensor. |
 | 0.0.38  | Fixed a bug in networking code where login / password was always set to "default", "default" regardless of what was set in config.json. |
