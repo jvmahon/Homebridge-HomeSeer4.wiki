@@ -1,4 +1,10 @@
 # A. Installation on Linux
+
+## Outdated (?)
+
+I believe these instructions are now a bit outdated and the instructions in the HomeBridge wiki may be a better guide. See https://github.com/nfarina/homebridge/wiki/Install-Homebridge-on-Debian-or-Ubuntu-Linux
+
+## Introduction
 This guide includes notes regarding installation on Linux and, specifically, on Raspberry Pi.
 
 My Linux knowledge is limited, so I'd welcome any additional clarifications to this page from you Linux users out there! Here are the basics:
