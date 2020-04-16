@@ -35,7 +35,11 @@ There are two sample files there:
 
 
 # B. Set HomeSeer to Display Reference Numbers!
-In order to set up the config.json file needed to use this plugin, you will first need to set HomeSeer to display the Home Seer Device Reference numbers. From the HomeSeer "Tools" menu, choose "Setup". Then choose the "Custom" tab and click the check box next to "Show Device Reference Number on Device Management Page (for developers)." setting.
+In order to set up the config.json file needed to use this plugin, you will first need to set HomeSeer to display the Home Seer Device Reference numbers. 
+
+For HomeSeer 3: From the HomeSeer "Tools" menu, choose "Setup". Then choose the "Custom" tab and click the check box next to "Show Device Reference Number on Device Management Page (for developers)" setting. The device reference number will then show in the "Ref" column.
+
+For HomeSeer 4: From the HomeSeer "Tools" menu, choose "Setup". Then choose the "Custom" tab and click the check box next to "Show Device Ref on Status Page" setting. The device reference number will then show on the Device's "Status/Graphics" page. In HomeSeer 4 it will be labeled the "ID" rather than "Ref".  Note that for a device with multiple functions, there will be a different ID for each function. 
 
 # C. Formatting Must Be Precise!
 Note: Be very careful how you set up this file! A common error is extra or missing commas. Note that the last item in the "Accessories" group should NOT have a comma after it. See the example files.
