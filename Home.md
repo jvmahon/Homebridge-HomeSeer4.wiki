@@ -10,7 +10,7 @@ If you're looking for help, please also review the entire ReadMe page at https:/
 
 * Update - The Homebridge wiki has added updated instructions to install HomeBridge in Windows, Linux, and other platforms. You might want to check out those instructions for other installation options (and they may be more up-to-date for Linux and other platforms). See https://github.com/nfarina/homebridge/wiki
 
-* Also, I've heard this configuration interface can be useful for HomeBridge (I haven't tested it myself, but you may want to check it out). See https://github.com/oznu/homebridge-config-ui-x
+* Also, I've heard this configuration interface can be useful for HomeBridge (I haven't tested it myself, but you may want to check it out) -I suggest making sure you have the "basic" HomeSeer plugin working before adding this). See https://github.com/oznu/homebridge-config-ui-x
 
 * [[Windows 10 Installation and Common Errors Installing on Windows | Windows 10 Installation]]
 
