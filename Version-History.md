@@ -1,5 +1,7 @@
 | Version | Description|
 | ------- | --- |
+| 1.0.0   | First Release Candidate with common functionality on both HomeSeer 3 and HomeSeer 4 |
+| 0.0.46 | Updated lock functionality so if you have an associated door sensor, the code will prevent locking while the door is open.|
 | 0.0.43  | Changed telnet interface to use a queue with 50mSec spacing between commands sent to HomeSeer. This was to fix an error that occurred when scenes were activated with many commands. Also changed how dimmer lights turn on - updated so that, when an icon is tapped in iOS Home, the light is first sent its "last value" - that is, no longer sending 255 to turn on the dimmer, but using its actual last value stored in iOS Home app.|
 | 0.0.40  | Fixed a type conversion bug in processing received data.|
 | 0.0.39  | Fixed a bug in sensor code that caused crash when adding a TemperatureSensor. |
