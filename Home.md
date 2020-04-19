@@ -84,7 +84,7 @@ And for reference, take a look at the sample configuration file config.sample.js
 
 For those interested, a listing of all config.json device parameters (on a per-device-type basis is provided here: [[Listing of all Device Configuration Parameters | Config.json Settings]]. At present, its not well documented.
 
-*Pay Close Attention During First Run Startup*: Version 2.1+ of this plugin includes additional config.json file error checking. Be sure to pay attention to the screen messages displayed during HomeBridge startup -- particularly watch for messages displayed in red (which I've usually used when I stop further processing) or magenta (which I usually use for warnings). Yes, I know I haven't been entirely consistent in color use for these messages.
+*Pay Close Attention During First Run Startup*: Be sure to pay attention to the screen messages displayed during HomeBridge startup -- particularly watch for messages displayed in red (which I've usually used when I stop further processing) or yellow(which I usually use for warnings). 
 
 ## 4. Running HomeSeer Events
 
