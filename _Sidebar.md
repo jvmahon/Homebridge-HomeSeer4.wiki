@@ -13,6 +13,10 @@
 
 - [Running Multiple Instances of HomeBridge](Running-Multiple-Instances-of-HomeBridge)
 
+## Trouble Updating Plugin to a New Version?
+
+[Updating Problem](Problems-Updating-to-Version-1.0.0)
+
 ## Configuring Devices
 
 * [Setting Up Your config.json file](Setting-Up-Your-Config.json-file)
