@@ -31,7 +31,7 @@ npm delete homebridge-homeseer4
 
 ## Step #4 - Re-Install the Plugin:
 `````
-npm -g install homebridge-homeseer4
+npm -g install homebridge-homeseer4@latest
 `````
 
 ## Step #5 - Check the Installation
