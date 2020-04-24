@@ -57,7 +57,7 @@ And for reference, take a look at the sample configuration file config.sample.js
 |-------------------------------------------	|----------------------	|---------------------	|------------------	|
 | <b>Lights and Switches                       	| Lightbulb            	| Switch              	| Outlet           	|
 | <b>Doors, Windows, Locks and Security Types: 	| Lock                 	| Door                	| GarageDoorOpener 	|
-|                                           	| Window               	| WindowCovering      	| SecuritySystem   	|
+|                                           	| Window               	| WindowCovering      	| SecuritySystem (HomeKit Alarm Type)   	|
 | <b>SensorTypes:                              	| CarbonMonoxideSensor 	| CarbonDioxideSensor 	| ContactSensor    	|
 |                                           	| HumiditySensor       	| LeakSensor          	| LightSensor      	|
 |                                           	| MotionSensor         	| OccupancySensor     	| SmokeSensor      	|
