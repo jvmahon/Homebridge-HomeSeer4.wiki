@@ -83,7 +83,7 @@ This section needs to be cleaned up! This is a listing of all the parameters tha
 |---|---|---|---|
 | name |	Optional	|	All 	| Automatically set to the Homeseer room name + device name if not user-specified
 | ref	 |	Mandatory	|	All 	|	User selected. Generally set to the reference # of the primary HomeSeer device for the given "type". For Thermostats, this is the primary temperature sensor device.
-| uuid_base |	Optional	|	All 	|	Usually automatically set to "Ref" + the reference #
+| uuid_base |	Optional	|	All 	|	User's generally don't have to set this unless you have the same homeseer reference number being used for more than one device. An example of when this might be done is shown here: https://github.com/jvmahon/Homebridge-HomeSeer4/wiki/Show-the-same-device-in-multiple-rooms.  Usually automatically set to "Ref" + the reference #
 | batteryRef		|	Optional	|	All 	|	Identifies the related 'battery' device, if any. Plugin can automatically determine this for Z-Wave devices.
 | batteryThreshold	|	Optional	|	All 	|	User can select the battery threshold, if desired.
 | onValue |	Optional	|	Lights, Fan, Outlet, Switches 	|	User RARELY needs to set this. Generally, only set if your device turns on using a value other than 255.
