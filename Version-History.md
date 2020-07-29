@@ -1,5 +1,6 @@
 | Version | Description|
 | ------- | --- |
+| 1.0.5 | Fixed a  bug when adding a Heating-Only or Cooling-Only thermostat |
 | 1.0.4   | Added colorTemperatureRef parameters to dimmable light bulbs. Added minCelsius and maxCelsius to Temperature Sensors. See  [Setting Up Your Confg.json file, Complex Settings](Setting-Up-Your-Config.json-file#g-complex-settings---)|
 | 1.0.0   | First release version with common functionality on both HomeSeer 3 and HomeSeer 4 |
 | 0.0.46 | Updated lock functionality so if you have an associated door sensor, the code will prevent locking while the door is open.|
