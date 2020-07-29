@@ -89,8 +89,11 @@ This section needs to be cleaned up! This is a listing of all the parameters tha
 | onValue |	Optional	|	Lights, Fan, Outlet, Switches 	|	User RARELY needs to set this. Generally, only set if your device turns on using a value other than 255.
 | offValue |	Optional	|	Lights, Fan, Outlet, Switches 	|	User RARELY needs to set this. Generally, only set if your device turns off using a value other than 0.
 | levels |	Optional	|	Lights, Fan	|	User RARELY needs to set this. Used to set the number of levels used by a device supporting a percentage setting. Z-Wave has a quirk that it only supports 99 levels (0 - 99%) . Most other lighting / multilevel devices support 100 levels (0 - 100%)
+| colorTemperatureRef | Optional | Lightbulb | Set to HomeSeer device reference used to select color Temperature of a "white" bulb. Expressed in units of mirek.  Apple iOS's Home application can set this to a value of 50-400 mirek.
 | offValues |	Optional	|	Sensors	|	An ARRAY of  values used for sensor devices. Should be set to include all possible values reported by HomeSeer for an "off" or "untriggered state".
 | tamperRef |	Optional	|	Sensors |	User selected. Generally set to the reference # of the a HomeSeer tamper device. May be used for some sensors
+| minCelsius |	Optional	|	TemperatureSensor |	minimum temperature that can be reported. Must be expressed in Celsius (even if HomeSeer is set to Fahrenheit)
+| maxCelsius |	Optional	|	TemperatureSensor |	maximum temperature that can be reported. Must be expressed in Celsius (even if HomeSeer is set to Fahrenheit)
 | lockValue |	Optional 	|	Lock	|	Value to command HomeSeer to lock door / reported when door is locked.
 | unlockValue |	Optional 	|	Lock	|	Value to command HomeSeer to unlock door / reported when door is unlocked.
 | doorSensorRef	 |	Optional 	|	Lock	|	Set to ref # of contact sensor indicating if door is open or closed. "doorSensorRef" doesn't do anything. In future versions of plugin, it may be used to inhibit door locking if the door isn't fully closed.
