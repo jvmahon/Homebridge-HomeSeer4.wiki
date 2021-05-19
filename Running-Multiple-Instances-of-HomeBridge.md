@@ -2,6 +2,9 @@
 # Running Mulitple Instances of HomeBridge
 This is a stub entry explaining how to run multiple instances of homebridge at once. Additional edits for clarity would be appreciated.
 
+Update: As of Homebridge 1.3, this is completely out-of-date. Homebridge now has a way of running multiple instances of a plugin. Its much better than this method. Use Config-ui-x to set that up.
+
+
 In some cases, a user may want to simultaneously run more than on instance of homebridge and the HomeSeer plugin. Reasons for this can include:
 * You will need to run multiple instances if you have more than ~145 accessories to be bridged
 * You may obtain better performance using multiple instances if you need to support different homebridge "platforms" and some of them can be blocking or respond slowly. In particular, I have found that other plugin that communicate with a 'cloud' service seem to block and slow homebridge while they are operating. For that reason, I prefer to place other plugins in a separate instance of homebridge so they don't block the HomeSeer plugin.
