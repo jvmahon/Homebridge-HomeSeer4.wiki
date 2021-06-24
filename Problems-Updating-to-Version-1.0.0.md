@@ -2,6 +2,9 @@
 
 I have no idea why, but the normal npm update problem seems to have problems updating from the 0.0.X versions to the 1.x.x version of the plugin.  Here's some ways to try and fix.
 
+## Step #0 - This Wiki Entry is out of date
+This entry is a bit out of date. First try updating from the config-ui-x interface. The remaining instructions can be followed if that fails.
+
 ## Step #1 - List all your plugins using the following command
 `````
 npm -g list --depth=0
