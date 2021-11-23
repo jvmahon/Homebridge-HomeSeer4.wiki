@@ -36,12 +36,16 @@ To check which version you currently have installed, run the command:
 npm -g list --depth=0
 `````
 
-## 2. Configuring HomeSeer - Enable the HomeSeer ASCII Commands Interface Port!
+## 2. Configuring HomeSeer - Enable the HomeSeer ASCII Commands Interface Port! Use a Static IP Address!
+
+### Turn on ASCII Interface
 
 The plugin requires that you enable the HomeSeer ASCII Port interface. To do so, the "Enable control using ASCII commands" box must be selected on the HomeSeer "Network" settings page. From the "Tools" menu on the HomeSeer web page, select the "Setup" sub-menu  and then the "Network" tab on the web page that appears. After making this change, **You must re-start HomeSeer** or the interface won't enable.  Be sure to also keep the JSON interface enabled.
 
 ![](https://github.com/jvmahon/homebridge-homeseer4/blob/master/docs/Setup/ASCII%20Interface.PNG)
 
+### Use a Static IP Address
+It is strongly recommended that your HomeSeer system use a static IP address. If you don't do this, there's a chance that if HomeSeer reboots, it could be assigned a different IP address invalidating the IP address you put in your config.json.
 
 ## 3. Setting Up Your Config.json file
 
