@@ -1,4 +1,11 @@
 (This is a work in progress!)
+
+# Update - Use Config-UI-X Interface
+
+This wiki file needs to be updated. You can now use the Config-UI-X interface to configure
+
+
+
 # A. Start with the Example config.json files!
 A good starting point to setting up the config.json file is the examples found at: https://github.com/jvmahon/homebridge-homeseer4/tree/master/config .
 There are two sample files there:
