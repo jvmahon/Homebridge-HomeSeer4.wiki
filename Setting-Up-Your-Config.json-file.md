@@ -2,9 +2,16 @@
 
 # Update - Use Config-UI-X Interface
 
-This wiki file needs to be updated. You can now use the Config-UI-X interface to configure
+## This wiki file needs to be updated. You can now use the Config-UI-X interface to configure
 
+I need to add instructions on how to do this, but the following 3 images should be a good hint. 
+**"Old" manual instructions start below these images.**
 
+![](https://github.com/jvmahon/homebridge-homeseer4/blob/master/docs/Configure/Config1.PNG)
+
+![](https://github.com/jvmahon/homebridge-homeseer4/blob/master/docs/Configure/Config2.PNG)
+
+![](https://github.com/jvmahon/homebridge-homeseer4/blob/master/docs/Configure/Config3.PNG)
 
 # A. Start with the Example config.json files!
 A good starting point to setting up the config.json file is the examples found at: https://github.com/jvmahon/homebridge-homeseer4/tree/master/config .
