@@ -126,7 +126,7 @@ This section needs to be cleaned up! This is a listing of all the parameters tha
 | disarmedValues	|	Optional 	|	SecuritySystem	|	Array of Values reporting system is disarmed.
 | alarmValues		|	Optional 	|	SecuritySystem	|	Array of Values reporting system is currently in an alarm triggered state.
 | controlRef		|	Optional 	|	Thermostat	|				Set to HomeSeer device by which you select the Off / Heat / Cool / Auto state.
-| stateRef			|	Optional 	|	Thermostat	|				Set to HomeSeer device reporting the actually running state (Off / Heat / Cool). Sometimes this is the same as controlRef!
+| stateRef			|	Optional 	|	Thermostat	|				Set to HomeSeer device reporting the actually running state (Off / Heat / Cool). If there is no separate stateRef for your device, try setting this the same as controlRef (though that will likely show as the system always running in Heat or Cool). However, there must always be a device that corresponds to controlRef where you actually set the mode for your HVAC system!
 | heatingSetpointRef |	Optional 	|	Thermostat	|	Either "heatingSetpointRef" or "coolingSetpointRef" must be set (usually both are!)
 | coolingSetpointRef |	Optional 	|	Thermostat	|	Either "heatingSetpointRef" or "coolingSetpointRef" must be set (usually both are!)
 | humidityRef		|	Optional 	|	Thermostat	|	optional. Set to HomeSeer device that provides a humidity report.
