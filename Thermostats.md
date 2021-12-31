@@ -66,3 +66,15 @@ See below for the parameters to be set in your homebridge config.json file to cr
 ```
 
 ***
+
+# "Control Use" Control Fields for stateRef and controlRef
+
+Note that some drivers set the "Control Use" field for stateRef and controlRef incorrectly.
+
+Please check the "Control Use" fields for your controlRef and stateRef devices and set as shown below.
+
+Note that the "controlRef" device will generally include an "Auto" while the "stateRef" device will not.
+
+
+![](https://github.com/jvmahon/Homebridge-HomeSeer4/blob/3cde7037a1fa07e9b83d5210d314bf0fa44491f2/docs/Thermostats/ThermostatControlUse.PNG)
+
