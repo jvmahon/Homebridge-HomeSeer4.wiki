@@ -3,7 +3,7 @@
 ## Raspberry Pi
 
 Most of the instructions, below, are now outdated for Raspberry Pi. The easiest way to install on Raspberry Pi is using Raspberry Pi Imager. 
-[Raspberry Pi Imager](https://www.raspberrypi.com/software/)
+[Raspberry Pi Imager](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started)
 
 From Raspberry Pi Imager, click on the "Choose OS" button, then "Other specific-purpose OS", then "Home Assistants and home automation" then "Homebridge" to build a Raspberry Pi image with homebridge already set up.
 
