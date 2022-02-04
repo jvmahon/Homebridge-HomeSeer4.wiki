@@ -1,5 +1,14 @@
 # A. Installation on Linux
 
+## Raspberry Pi
+
+Most of the instructions, below, are now outdated for Raspberry Pi. The easiest way to install on Raspberry Pi is using Raspberry Pi Imager. 
+[Raspberry Pi Imager](https://www.raspberrypi.com/software/)
+
+From Raspberry Pi Imager, click on the "Choose OS" button, then "Other specific-purpose OS", then "Home Assistants and home automation" then "Homebridge" to build a Raspberry Pi image with homebridge already set up.
+
+
+
 ## Outdated (?)
 
 I believe these instructions are now a bit outdated and the instructions in the HomeBridge wiki may be a better guide. See https://github.com/nfarina/homebridge/wiki/Install-Homebridge-on-Debian-or-Ubuntu-Linux
