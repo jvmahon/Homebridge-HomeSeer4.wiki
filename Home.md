@@ -16,6 +16,8 @@ If you're looking for help, please also review the entire ReadMe page at https:/
 
 * [[Linux Installation and Common Errors Installing on Linux | Linux Installation and Errors]]
 
+** Recommendation - I recommend you install HomeBridge and the plugin on the same computer that you use for running HomeSeer. You'll get better performance that way.  Homebridge and the plugin use extremely little processing power and you'll likely find that the delay and processing power of communicating over a network to a separate Homebridge box is likely greater than if you just have it all on one system. That being said, its a difference of fractions of a second -- I've done both and you'll get good performance either way.
+
 ### 1.1. Updating The HomeSeer Plugin
 From time-to-time, you may want to update the Homebridge-Homeseer4-Plugin to the latest version. This is done through the npm update command. To update the plugin, simply enter the following at a command prompt:
 `````
