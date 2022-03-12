@@ -5,19 +5,13 @@
 
 ## Installation
 
-- [Linux Installation](Linux-Installation-and-Errors)
+I've deleted most of my "old" installation instructions that used to be here.  Homebridge has updated their instructions and they are now more comprehensive than what I had.  Just follow their instructions: https://www.npmjs.com/package/homebridge
 
-- [Windows 10 Installation](Windows-10-Installation)
-
-  - [Automatic Startup](Automatically-Start-HomeSeer-and-Homebridge-at-Windows-Startup)
-
-- [Running Multiple Instances of HomeBridge](Running-Multiple-Instances-of-HomeBridge)
-
-## Trouble Updating Plugin to a New Version?
-
-[Updating Problem](Problems-Updating-to-Version-1.0.0)
+And be sure to use config-ui-x. Its really great for setting up the plugin.
 
 ## Configuring Devices
+
+These instructions are now a bit out of date. You can follow them to set up the plugin, but  there is now a settings interface in config-ui-x which makes it much easier.
 
 * [Setting Up Your config.json file](Setting-Up-Your-Config.json-file)
 
