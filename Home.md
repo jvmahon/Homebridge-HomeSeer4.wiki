@@ -1,6 +1,6 @@
 # Welcome to the homebridge-homeseer wiki!
 
-This is a placeholder for an updated plugin for HomeSeer 4.
+Homebridge-HomeSeer4 is a Homebridge plugin for the HomeSeer 3 and 4 home control systems (www.homeseer.com)
 
 If you're looking for help, please also review the entire ReadMe page at https://www.npmjs.com/package/homebridge-homeseer4-plugin. There's a lot of information there that isn't repeated in the wiki pages.
 
@@ -8,35 +8,22 @@ If you're looking for help, please also review the entire ReadMe page at https:/
 
 ## 1. Installation of HomeBridge and Plugin
 
-* Update - The Homebridge wiki has added updated instructions to install HomeBridge in Windows, Linux, and other platforms. You might want to check out those instructions for other installation options (and they may be more up-to-date for Linux and other platforms). See https://github.com/nfarina/homebridge/wiki
+I've deleted most of my old instructions from this page.  Homebridge has updated their instructions and they are now the ones to follow. See https://www.npmjs.com/package/homebridge
 
-* Also, I've heard this configuration interface can be useful for HomeBridge (I haven't tested it myself, but you may want to check it out) -I suggest making sure you have the "basic" HomeSeer plugin working before adding this). See https://github.com/oznu/homebridge-config-ui-x
+Simply install the plugin from the config-ui-x by search for homebridge-homeseer4!
 
-* [[Windows 10 Installation and Common Errors Installing on Windows | Windows 10 Installation]]
+![image](https://user-images.githubusercontent.com/15061942/158026841-29fe9045-9764-4232-a9dd-2d0efddc4265.png)
 
-* [[Linux Installation and Common Errors Installing on Linux | Linux Installation and Errors]]
+
+After the plugin installs, choose the tools icon (1) then "Bridge Settings" to set up the plugin as a child bridge (highly recommended to do this). Restart Homebridge, and go back to the Bridge settings to pair the child bridge with your iOS device.  Finally, go to the settings tab (2) to start configuring devices.
+
+![image](https://user-images.githubusercontent.com/15061942/158026903-3be1a072-7afb-4df2-8f67-b1d1dd9db711.png)
+
 
 ** Recommendation - I recommend you install HomeBridge and the plugin on the same computer that you use for running HomeSeer. You'll get better performance that way.  Homebridge and the plugin use extremely little processing power and you'll likely find that the delay and processing power of communicating over a network to a separate Homebridge box is likely greater than if you just have it all on one system. That being said, its a difference of fractions of a second -- I've done both and you'll get good performance either way.
 
-### 1.1. Updating The HomeSeer Plugin
-From time-to-time, you may want to update the Homebridge-Homeseer4-Plugin to the latest version. This is done through the npm update command. To update the plugin, simply enter the following at a command prompt:
-`````
-npm -g update
-`````
-Note that this will update all of your npm modules (including those unrelated to Homebridge and this plugin). If you want to update only the homeseer plugin, then enter:
-`````
-npm -g update homebridge-homeseer4@latest
-`````
 
-From time-to-time, I've noticed that npm doesn't do an update even though it should. So if you know there is another version available, you run the update, and nothing happens, re-run the install command and re-install over the 'old' version.
-`````
-npm -g install homebridge-homeseer4@latest
-`````
 
-To check which version you currently have installed, run the command:
-`````
-npm -g list --depth=0
-`````
 
 ## 2. Configuring HomeSeer - Enable the HomeSeer ASCII Commands Interface Port! Use a Static IP Address!
 
